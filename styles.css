@@ -147,3 +147,9 @@ h2{font-size:clamp(40px,5.5vw,88px);line-height:1.02;margin:18px 0 20px}
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .intro{display:none}
 }
+
+/* Softer contours for interactive and illustrated surfaces. */
+.button,.nav-cta,.card-controls button,.menu-toggle{border-radius:999px}
+.hero-art img{border-radius:20px}
+.word-card,.about-mark,.partner{border-radius:24px;overflow:hidden}
+.about-mark:after{border-radius:15px}
