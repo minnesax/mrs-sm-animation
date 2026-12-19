@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f1">
+  <meta name="description" content="Mrs. Sm animation — английские слова через короткие визуальные истории. Бесплатный формат для уровней A2–B2.">
+  <title>Mrs. Sm animation — Слово оживает</title>
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="intro" id="intro" aria-hidden="true">
+    <img class="intro-mascot" src="assets/mascot.jpg" alt="">
+    <img class="intro-logo" src="assets/wordmark.png" alt="">
+  </div>
+  <header class="header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Mrs. Sm animation — на главную"><img src="assets/wordmark.png" alt="Mrs. Sm animation"></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Меню <span>☰</span></button>
+      <nav id="navigation" aria-label="Основная навигация">
+        <a href="#method">Метод</a><a href="#demo">Попробовать</a><a href="#about">О проекте</a><a href="#partners">Партнёрам</a>
+      </nav>
+      <a class="nav-cta" href="#demo">Начать <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow light"><span class="dot"></span> VISUAL ENGLISH LAB</div>
+        <h1 id="hero-title">Слово<br><em>оживает.</em></h1>
+        <p>Английский через короткие анимации. Увидьте смысл слова, почувствуйте контекст и возвращайтесь за новыми открытиями каждый день.</p>
+        <div class="hero-actions"><a class="button lime" href="#demo">Попробовать формат <span>↗</span></a><a class="text-link" href="#method">Как это работает <span>↓</span></a></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Зелёный слонёнок читает красную книгу">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <img src="assets/mascot.jpg" alt="">
+        <span class="art-label"><i></i> MASCOT / 01</span>
+      </div>
+      <div class="hero-bottom"><span>ONE WORD. ONE FEELING.</span><span>01 / 04</span></div>
+    </section>
+    <div class="facts shell" aria-label="Ключевые особенности">
+      <div><strong>Ежедневно</strong><span>Новые слова</span></div>
+      <div><strong>A2–B2</strong><span>Уровни английского</span></div>
+      <div><strong>Бесплатно</strong><span>Доступный формат</span></div>
+      <div><strong>Секунды</strong><span>На одну историю</span></div>
+    </div>
+    <section class="section shell" id="method">
+      <div class="section-heading"><div class="eyebrow"><span class="dot"></span> 01 / МЕТОД</div><h2>Учите глазами.<br><em>Запоминайте смыслом.</em></h2><p>Мы превращаем английские слова в маленькие визуальные истории. Вместо длинных списков вы видите слово в действии.</p></div>
+      <div class="features">
+        <article class="feature mint"><div class="feature-icon" aria-hidden="true">◉</div><span class="index">01</span><h3>Визуальный контекст</h3><p>Иллюстрация показывает ситуацию, в которой слово звучит естественно.</p></article>
+        <article class="feature blush"><div class="feature-icon" aria-hidden="true">✦</div><span class="index">02</span><h3>Без зубрёжки</h3><p>Связывайте образ со значением и возвращайтесь к нему в своём темпе.</p></article>
+        <article class="feature cream"><div class="feature-icon" aria-hidden="true">↗</div><span class="index">03</span><h3>Живой английский</h3><p>Полезные слова и примеры из повседневных разговоров.</p></article>
+        <article class="feature lilac"><div class="feature-icon" aria-hidden="true">◷</div><span class="index">04</span><h3>Удобный ритм</h3><p>Короткие истории легко вписываются в ежедневное повторение.</p></article>
+      </div>
+    </section>
+    <section class="demo-section" id="demo">
+      <div class="shell demo-layout">
+        <div class="section-heading"><div class="eyebrow"><span class="dot"></span> 02 / ИНТЕРАКТИВ</div><h2>Попробуйте<br><em>одно слово.</em></h2><p>Листайте карточки, слушайте произношение и знакомьтесь с английским в контексте.</p></div>
+        <div class="word-card">
+          <div class="scene" id="scene" aria-hidden="true"></div>
+          <div class="word-content"><div class="card-top"><span id="level" class="level">A2</span><span id="counter">01 / 03</span></div>
+            <h3 id="word" lang="en">Cozy</h3><p class="translation" id="translation">Уютный</p><p id="example" lang="en">This room feels cozy.</p><p class="example-ru" id="example-ru">В этой комнате уютно.</p>
+            <div class="card-controls"><button id="speak" class="sound" type="button">◖)) <span>Произношение</span></button><div><button id="prev" aria-label="Предыдущее слово">←</button><button id="next" aria-label="Следующее слово">→</button></div></div>
+            <span class="sr-only" id="announcement" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section shell about" id="about">
+      <div class="about-mark"><img src="assets/mark.png" alt="Знак Mrs. Sm animation"></div>
+      <div class="section-heading"><div class="eyebrow"><span class="dot"></span> 03 / О ПРОЕКТЕ</div><h2>Визуальный язык<br><em>для английского.</em></h2><p>Mrs. Sm animation создаёт микро-анимации для изучения слов. Наша идея — сделать знакомство с английским понятным, эмоциональным и доступным каждому.</p><p>Один образ, одно слово, одно чувство. Начните с примера и найдите свой ритм.</p><a class="inline-link" href="#demo">К карточкам слов ↗</a></div>
+    </section>
+    <section class="partner shell" id="partners">
+      <div><div class="eyebrow light"><span class="dot"></span> 04 / ПАРТНЁРАМ</div><h2>Инвестируем<br><em>в язык будущего.</em></h2></div>
+      <div class="partner-copy"><p>Мы открыты к диалогу с инвесторами и партнёрами, которым близка идея визуального образования. Обсудим развитие контента, масштабирование и новые форматы обучения.</p><a class="button lime" href="mailto:minnesax@gmail.com?subject=Mrs.%20Sm%20animation%20%E2%80%94%20Partnership">Связаться с нами <span>↗</span></a><a class="email" href="mailto:minnesax@gmail.com">minnesax@gmail.com</a></div>
+    </section>
+  </main>
+  <footer class="footer shell"><a class="brand" href="#home"><img src="assets/wordmark.png" alt="Mrs. Sm animation"></a><span>One word. One feeling.</span><a href="#home">Наверх ↑</a></footer>
+</body>
+</html>
+
